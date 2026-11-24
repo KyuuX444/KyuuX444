@@ -54,7 +54,14 @@ Database & Tooling :: SQL • Git
 ![Git](./assets/git.svg)
 
 ---
+![Statistik GitHub](./assets/section-stats.svg)
 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KyuuX444&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyuuX444&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+</p>
+
+---
 ![Proyek Unggulan](./assets/section-projects.svg)
 
 ### 01 // Kyzz Apis
