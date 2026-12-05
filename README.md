@@ -1,14 +1,19 @@
-<p align="center">
-  <img src="./assets/hero.svg" alt="Mommy Kyuu: Manga Cover" width="850" height="240" />
-</p>
-
-<p align="center">
-  <img src="./assets/overview-card.svg" alt="Strip 3-Panel Profil" width="850" height="148" />
-</p>
+<table>
+  <tr>
+    <td width="37%" align="center" valign="middle">
+      <img src="./assets/donghua-character.jpg" alt="Mommy Kyuu: Ilustrasi Karakter Donghua Full-Body" width="300" height="450" />
+    </td>
+    <td width="63%" valign="top">
+      <img src="./assets/hero.svg" alt="Mommy Kyuu: Gulungan Utama" width="520" height="230" />
+      <br/><br/>
+      <img src="./assets/overview-card.svg" alt="Status Kultivasi dan Profil Singkat" width="520" height="190" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-<img src="./assets/section-about.svg" alt="Chapter 01: Tentang Saya" width="850" height="48" />
+<img src="./assets/section-about.svg" alt="Gulungan 01: Tentang Saya" width="850" height="48" />
 
 > *"Mengubah ide menjadi perangkat lunak fungsional melalui rekayasa pragmatis dan eksperimen berkelanjutan."*
 
@@ -23,7 +28,7 @@
 
 <br/>
 
-<img src="./assets/section-tech.svg" alt="Chapter 02: Arsenal & Stack" width="850" height="48" />
+<img src="./assets/section-tech.svg" alt="Gulungan 02: Arsenal dan Stack" width="850" height="48" />
 
 <p align="center">
   <img src="./assets/go.svg" alt="Go" width="124" height="40" />
@@ -43,16 +48,16 @@
 
 <br/>
 
-<img src="./assets/section-stats.svg" alt="Chapter 03: Statistik GitHub" width="850" height="48" />
+<img src="./assets/section-stats.svg" alt="Gulungan 03: Statistik GitHub" width="850" height="48" />
 
 <p align="center">
-  <img width="415" height="170" src="https://github-readme-stats.vercel.app/api?username=KyuuX444&show_icons=true&include_all_commits=true&bg_color=0d111a&title_color=38bdf8&text_color=cbd5e1&icon_color=ff3366&border_color=f8fafc&border_radius=4" alt="Statistik GitHub KyuuX444" />
-  <img width="340" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyuuX444&layout=compact&langs_count=8&bg_color=0d111a&title_color=ff3366&text_color=cbd5e1&border_color=f8fafc&border_radius=4" alt="Bahasa Teratas KyuuX444" />
+  <img width="415" height="170" src="https://github-readme-stats.vercel.app/api?username=KyuuX444&show_icons=true&include_all_commits=true&bg_color=0a0d14&title_color=d4af37&text_color=f3ede2&icon_color=2dd4bf&border_color=d4af37&border_radius=4" alt="Statistik GitHub KyuuX444" />
+  <img width="340" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyuuX444&layout=compact&langs_count=8&bg_color=0a0d14&title_color=2dd4bf&text_color=f3ede2&border_color=2dd4bf&border_radius=4" alt="Bahasa Teratas KyuuX444" />
 </p>
 
 <br/>
 
-<img src="./assets/section-projects.svg" alt="Chapter 04: Story Arcs" width="850" height="48" />
+<img src="./assets/section-projects.svg" alt="Gulungan 04: Karya dan Gulungan" width="850" height="48" />
 
 <p align="center">
   <a href="https://api.kyzzz.xyz">
@@ -91,7 +96,7 @@
 
 <br/>
 
-<img src="./assets/section-connect.svg" alt="Chapter 05: Hubungi Saya" width="850" height="48" />
+<img src="./assets/section-connect.svg" alt="Gulungan 05: Hubungi Saya" width="850" height="48" />
 
 <p align="center">
   <a href="https://instagram.com/kyzzapis"><img src="./assets/instagram.svg" alt="Instagram" width="144" height="40" /></a>
@@ -103,5 +108,5 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="To Be Continued" width="850" height="64" />
+  <img src="./assets/footer.svg" alt="Bab Berlanjut" width="850" height="64" />
 </p>

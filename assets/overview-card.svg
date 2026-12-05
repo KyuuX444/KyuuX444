@@ -1,84 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 148" width="850" height="148">
-  <defs>
-    <pattern id="stripDots" width="8" height="8" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#1e293b" fill-opacity="0.5"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" width="520" height="190">
+  <rect x="2" y="2" width="516" height="186" rx="4" fill="#0a0d14" stroke="#2dd4bf" stroke-width="1.6"/>
+  <path d="M8 22 L8 8 L22 8 M498 8 L512 8 L512 22 M8 168 L8 182 L22 182 M498 182 L512 182 L512 168" fill="none" stroke="#d4af37" stroke-width="1.8"/>
 
-  <!-- Panel 1: Koma 01 - Origin -->
-  <g transform="translate(4, 4)">
-    <rect x="4" y="4" width="266" height="134" rx="3" fill="#38bdf8"/>
-    <rect x="0" y="0" width="266" height="134" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="2"/>
-    <rect x="0" y="0" width="266" height="134" rx="3" fill="url(#stripDots)"/>
-    <rect x="0" y="0" width="266" height="28" fill="#161e2e"/>
-    <line x1="0" y1="28" x2="266" y2="28" stroke="#f8fafc" stroke-width="1.5"/>
-    <text x="14" y="19" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#38bdf8">
-      KOMA 01 // Profil
-    </text>
-    <text x="252" y="19" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#94a3b8">
-      出身
-    </text>
-    <text x="16" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#ffffff">
-      17 Tahun • Indonesia
-    </text>
-    <text x="16" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8">
-      Jawa Tengah, ID
-    </text>
-    <rect x="16" y="104" width="112" height="20" rx="2" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
-    <text x="72" y="118" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#bae6fd">
-      Alias: S.d.y
-    </text>
-  </g>
+  <!-- Header -->
+  <text x="22" y="30" font-family="'Georgia', serif" font-size="13.5" font-weight="800" fill="#d4af37">
+    Status Kultivasi // Profil Singkat
+  </text>
+  <line x1="22" y1="40" x2="498" y2="40" stroke="#1e293b" stroke-width="1.2"/>
 
-  <!-- Panel 2: Koma 02 - Target -->
-  <g transform="translate(290, 4)">
-    <rect x="4" y="4" width="266" height="134" rx="3" fill="#ff3366"/>
-    <rect x="0" y="0" width="266" height="134" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="2"/>
-    <rect x="0" y="0" width="266" height="134" rx="3" fill="url(#stripDots)"/>
-    <rect x="0" y="0" width="266" height="28" fill="#161e2e"/>
-    <line x1="0" y1="28" x2="266" y2="28" stroke="#f8fafc" stroke-width="1.5"/>
-    <text x="14" y="19" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#ff3366">
-      KOMA 02 // Target
-    </text>
-    <text x="252" y="19" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#94a3b8">
-      目標
-    </text>
-    <text x="16" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#ffffff">
-      Senior Developer
-    </text>
-    <text x="16" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8">
-      Backend Engineering &amp; Dev Tools
-    </text>
-    <rect x="16" y="104" width="144" height="20" rx="2" fill="#0f172a" stroke="#ff3366" stroke-width="1"/>
-    <text x="88" y="118" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#fda4af">
-      High-Perf Systems
-    </text>
-  </g>
+  <!-- Row 1 -->
+  <text x="22" y="68" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#2dd4bf">USIA &amp; ASAL</text>
+  <text x="165" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#f3ede2">17 Tahun, Jawa Tengah, Indonesia</text>
 
-  <!-- Panel 3: Koma 03 - Status -->
-  <g transform="translate(576, 4)">
-    <rect x="4" y="4" width="266" height="134" rx="3" fill="#38bdf8"/>
-    <rect x="0" y="0" width="266" height="134" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="2"/>
-    <rect x="0" y="0" width="266" height="134" rx="3" fill="url(#stripDots)"/>
-    <rect x="0" y="0" width="266" height="28" fill="#161e2e"/>
-    <line x1="0" y1="28" x2="266" y2="28" stroke="#f8fafc" stroke-width="1.5"/>
-    <text x="14" y="19" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#38bdf8">
-      KOMA 03 // Status
-    </text>
-    <text x="252" y="19" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#94a3b8">
-      状態
-    </text>
-    <g transform="translate(16, 48)">
-      <rect x="0" y="0" width="154" height="30" rx="3" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
-      <text x="77" y="20" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#bae6fd">
-        Online &amp; Aktif
-      </text>
-    </g>
-    <text x="16" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#cbd5e1">
-      Mode: Builder
-    </text>
-    <text x="16" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#94a3b8">
-      Siap kolaborasi &amp; eksperimen
-    </text>
-  </g>
+  <!-- Row 2 -->
+  <text x="22" y="98" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#2dd4bf">TARGET</text>
+  <text x="165" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#f3ede2">Senior Developer / Backend Engineer</text>
+
+  <!-- Row 3 -->
+  <text x="22" y="128" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#2dd4bf">FOKUS</text>
+  <text x="165" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#f3ede2">REST API, Bot Otomatisasi, Dev Tools</text>
+
+  <!-- Row 4 -->
+  <text x="22" y="158" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#2dd4bf">STATUS</text>
+  <rect x="165" y="143" width="160" height="22" rx="2" fill="#131926" stroke="#2dd4bf" stroke-width="1"/>
+  <text x="245" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#2dd4bf">Aktif &amp; Bereksperimen</text>
 </svg>

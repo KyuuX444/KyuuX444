@@ -1,16 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 64" width="850" height="64">
-  <defs>
-    <pattern id="footerDots" width="8" height="8" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#1e293b" fill-opacity="0.55"/>
-    </pattern>
-  </defs>
-  <rect x="4" y="6" width="840" height="52" rx="3" fill="#ff3366"/>
-  <rect x="0" y="2" width="840" height="52" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="2"/>
-  <rect x="0" y="2" width="840" height="52" rx="3" fill="url(#footerDots)"/>
-  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#f8fafc">
-    つづく // To Be Continued...
+  <rect x="2" y="4" width="846" height="56" rx="4" fill="#0a0d14" stroke="#d4af37" stroke-width="1.8"/>
+  <path d="M8 20 L8 10 L18 10 M832 10 L842 10 L842 20 M8 44 L8 54 L18 54 M832 54 L842 54 L842 44" fill="none" stroke="#2dd4bf" stroke-width="1.5"/>
+  <rect x="22" y="18" width="28" height="28" rx="2" fill="#e11d48"/>
+  <text x="36" y="37" text-anchor="middle" font-family="'Georgia', serif" font-size="13" font-weight="900" fill="#f3ede2">終</text>
+  <text x="64" y="37" font-family="'Georgia', serif" font-size="15" font-weight="800" fill="#f3ede2">
+    Bab Berlanjut...
   </text>
-  <text x="816" y="33" text-anchor="end" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#38bdf8">
+  <text x="824" y="36" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#2dd4bf">
     Mommy Kyuu (S.d.y) • Jawa Tengah, ID
   </text>
 </svg>

@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 40" width="124" height="40">
-  <rect x="3" y="3" width="120" height="36" rx="3" fill="#ff3366"/>
-  <rect x="0" y="0" width="120" height="36" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="1.6"/>
+  <rect x="2" y="2" width="120" height="36" rx="3" fill="#0a0d14" stroke="#d4af37" stroke-width="1.4"/>
   <!-- Node.js Hexagon Icon -->
   <g transform="translate(10, 9)">
     <polygon points="9,0 18,5 18,15 9,20 0,15 0,5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.3"/>

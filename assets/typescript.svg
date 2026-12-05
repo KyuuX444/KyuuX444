@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 40" width="134" height="40">
-  <rect x="3" y="3" width="130" height="36" rx="3" fill="#38bdf8"/>
-  <rect x="0" y="0" width="130" height="36" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="1.6"/>
+  <rect x="2" y="2" width="130" height="36" rx="3" fill="#0a0d14" stroke="#2dd4bf" stroke-width="1.4"/>
   <!-- TS Square Icon -->
   <rect x="10" y="9" width="18" height="18" rx="3" fill="#2563eb"/>
   <text x="19" y="22.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="800" fill="#ffffff">TS</text>
