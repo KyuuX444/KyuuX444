@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 36" width="140" height="36">
-  <rect width="140" height="36" rx="6" fill="#0b111e" stroke="#1e293b" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 40" width="144" height="40">
+  <rect x="3" y="3" width="140" height="36" rx="3" fill="#22c55e"/>
+  <rect x="0" y="0" width="140" height="36" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="1.6"/>
   <!-- Instagram Camera Vector -->
   <g transform="translate(10, 8)">
     <rect x="1" y="1" width="18" height="18" rx="5" fill="none" stroke="#60a5fa" stroke-width="1.8"/>

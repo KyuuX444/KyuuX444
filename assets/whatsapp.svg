@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 36" width="140" height="36">
-  <rect width="140" height="36" rx="6" fill="#0b111e" stroke="#1e293b" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 40" width="144" height="40">
+  <rect x="3" y="3" width="140" height="36" rx="3" fill="#22c55e"/>
+  <rect x="0" y="0" width="140" height="36" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="1.6"/>
   <!-- WhatsApp Phone Bubble Vector -->
   <g transform="translate(10, 8)">
     <path d="M10 1a9 9 0 0 0-7.8 13.5L1 19l4.7-1.2A9 9 0 1 0 10 1zm0 16.2a7.2 7.2 0 0 1-3.7-1l-.3-.2-2.8.7.7-2.7-.2-.3a7.2 7.2 0 1 1 6.3 3.5z" fill="#3b82f6"/>

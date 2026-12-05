@@ -1,123 +1,115 @@
-![Mommy Kyuu](./assets/hero.svg)
+<p align="center">
+  <img src="./assets/hero.svg" alt="Mommy Kyuu — Manga Cover" width="100%" />
+</p>
 
-```yaml
-identitas:
-  nama: Mommy Kyuu
-  alias: S.d.y
-  peran: Developer / Builder
-  usia: 17
-  asal: Jawa Tengah, Indonesia
-  cita_cita: Senior Developer
-  status: Aktif // Membangun & Bereksperimen
-  fokus:
-    - High-Performance REST APIs
-    - Bot Otomatisasi & Layanan Backend
-    - Developer Tooling & Utilitas
-    - Software Sistem Eksperimental
-```
+<p align="center">
+  <img src="./assets/overview-card.svg" alt="3-Panel Overview Strip" width="100%" />
+</p>
 
-![Ringkasan](./assets/overview-card.svg)
-
----
+<br/>
 
 ![Tentang Saya](./assets/section-about.svg)
 
-> **"Mengubah ide menjadi perangkat lunak fungsional melalui rekayasa pragmatis dan eksperimen berkelanjutan."**
+> *"Mengubah ide menjadi perangkat lunak fungsional melalui rekayasa pragmatis dan eksperimen berkelanjutan."*
 
-Mommy Kyuu (S.d.y) adalah seorang developer berusia 17 tahun asal Jawa Tengah, Indonesia, dengan ambisi kuat untuk berkembang menjadi seorang **Senior Developer**. Memiliki dedikasi tinggi dalam merancang arsitektur backend yang bersih, bot otomatisasi, serta aplikasi web modern. Selalu antusias mengeksplorasi berbagai runtime, arsitektur modular, dan alur kerja pengembangan yang efisien.
+**Mommy Kyuu** (`S.d.y`) adalah developer berusia 17 tahun asal Jawa Tengah, Indonesia, dengan ambisi berkembang menjadi **Senior Developer**. Fokus utama pada arsitektur backend yang bersih, bot otomatisasi, REST API berkinerja tinggi, serta utilitas developer yang ringan.
 
-- **Domisili & Usia:** 17 Tahun • Jawa Tengah, Indonesia
-- **Target Karier:** Senior Developer / Backend Engineer
-- **Fokus Utama:** Infrastruktur backend, perancangan API, bot otomatisasi, utilitas developer.
-- **Prinsip Kerja:** Arsitektur bersih, dependensi minimal, eksekusi cepat, dan konsumsi resource yang ringan.
+| Atribut | Detail |
+| :--- | :--- |
+| **Identitas** | Mommy Kyuu • `S.d.y` (`@KyuuX444`) |
+| **Domisili** | Jawa Tengah, Indonesia |
+| **Target Karier** | Senior Developer / Backend Engineer |
+| **Prinsip Kerja** | Arsitektur bersih, dependensi minimal, eksekusi cepat |
 
----
+<br/>
 
-![Keahlian & Teknologi](./assets/section-tech.svg)
-
-```
-Backend & Sistem   :: Go • Java • Kotlin • Node.js • PHP • Dart
-Frontend & Skrip   :: TypeScript • JavaScript • CSS
-Database & Tooling :: SQL • Git
-```
-
-![Go](./assets/go.svg)
-![JavaScript](./assets/javascript.svg)
-![TypeScript](./assets/typescript.svg)
-![Kotlin](./assets/kotlin.svg)
-![Java](./assets/java.svg)
-![Dart](./assets/dart.svg)
-![PHP](./assets/php.svg)
-![Node.js](./assets/nodejs.svg)
-![CSS](./assets/css.svg)
-![SQL](./assets/sql.svg)
-![Git](./assets/git.svg)
-
----
-![Statistik GitHub](./assets/section-stats.svg)
+![Arsenal & Stack](./assets/section-tech.svg)
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KyuuX444&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyuuX444&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img src="./assets/go.svg" alt="Go" />
+  <img src="./assets/kotlin.svg" alt="Kotlin" />
+  <img src="./assets/java.svg" alt="Java" />
+  <img src="./assets/nodejs.svg" alt="Node.js" />
+  <img src="./assets/php.svg" alt="PHP" />
+  <img src="./assets/dart.svg" alt="Dart" />
+</p>
+<p align="center">
+  <img src="./assets/typescript.svg" alt="TypeScript" />
+  <img src="./assets/javascript.svg" alt="JavaScript" />
+  <img src="./assets/css.svg" alt="CSS" />
+  <img src="./assets/sql.svg" alt="SQL" />
+  <img src="./assets/git.svg" alt="Git" />
 </p>
 
----
-![Proyek Unggulan](./assets/section-projects.svg)
+<br/>
 
-### 01 // Kyzz Apis
+![Power Level](./assets/section-stats.svg)
 
-![Kyzz Apis](./assets/kyzz-apis.svg)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KyuuX444&show_icons=true&include_all_commits=true&bg_color=0d111a&title_color=38bdf8&text_color=cbd5e1&icon_color=ff3366&border_color=f8fafc&border_radius=4" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyuuX444&layout=compact&langs_count=8&bg_color=0d111a&title_color=facc15&text_color=cbd5e1&border_color=f8fafc&border_radius=4" alt="Top Languages" />
+</p>
 
-Platform API dan developer tools untuk integrasi backend, pengolahan data, dan penyediaan endpoint layanan siap pakai.
+<br/>
 
-- **Kategori:** Public Developer Platform & API Suite
-- **Deployment:** [api.kyzzz.xyz](https://api.kyzzz.xyz)
+![Story Arcs](./assets/section-projects.svg)
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://api.kyzzz.xyz">
+        <img src="./assets/kyzz-apis.svg" alt="Kyzz Apis" width="100%" />
+      </a>
+      <br/>
+      <sub>Platform API &amp; developer tools untuk integrasi backend dan endpoint siap pakai.</sub>
+      <br/>
+      <sub><b>Live:</b> <a href="https://api.kyzzz.xyz">api.kyzzz.xyz</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tempfiles-ecru.vercel.app/">
+        <img src="./assets/kyzz-temp-file.svg" alt="Kyzz Temp" width="100%" />
+      </a>
+      <br/>
+      <sub>Temporary file hosting &amp; file sharing cepat untuk distribusi berkas sementara.</sub>
+      <br/>
+      <sub><b>Demo:</b> <a href="https://tempfiles-ecru.vercel.app/">tempfiles-ecru.vercel.app</a> • <b>Src:</b> <a href="https://sfile.co/aFV577xkdHi">sfile.co</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KyuuX444/kyzz-temp">
+        <img src="./assets/kyzz-temp-mail.svg" alt="Kyzz Temp Mail" width="100%" />
+      </a>
+      <br/>
+      <sub>Disposable temporary email modern untuk menerima verifikasi &amp; kotak masuk instan.</sub>
+      <br/>
+      <sub><b>Demo:</b> <a href="https://tempfiles-ecru.vercel.app/">tempfiles-ecru.vercel.app</a> • <b>Src:</b> <a href="https://github.com/KyuuX444/kyzz-temp">GitHub</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://shorturl.at/Yo20G">
+        <img src="./assets/base-rest-api.svg" alt="Base REST API" width="100%" />
+      </a>
+      <br/>
+      <sub>Base starter architecture &amp; fondasi modular untuk pengembangan REST API terstruktur.</sub>
+      <br/>
+      <sub><b>Src:</b> <a href="https://shorturl.at/Yo20G">shorturl.at/Yo20G</a></sub>
+    </td>
+  </tr>
+</table>
 
-### 02 // Kyzz Temp
-
-![Kyzz Temp](./assets/kyzz-temp-file.svg)
-
-Layanan temporary file hosting dan file sharing cepat untuk penyimpanan serta distribusi berkas sementara secara praktis.
-
-- **Kategori:** Temporary File Storage & Distribution
-- **Demo Langsung:** [tempfiles-ecru.vercel.app](https://tempfiles-ecru.vercel.app/)
-- **Source Code:** [sfile.co/aFV577xkdHi](https://sfile.co/aFV577xkdHi)
-
----
-
-### 03 // Kyzz Temp Mail
-
-![Kyzz Temp Mail](./assets/kyzz-temp-mail.svg)
-
-Layanan disposable temporary email modern untuk menerima email verifikasi dan kotak masuk sementara secara instan.
-
-- **Kategori:** Disposable Email Gateway & Inbox Receiver
-- **Demo Langsung:** [tempfiles-ecru.vercel.app](https://tempfiles-ecru.vercel.app/)
-- **Source Code:** [github.com/KyuuX444/kyzz-temp](https://github.com/KyuuX444/kyzz-temp)
-
----
-
-### 04 // Base REST API
-
-![Base REST API](./assets/base-rest-api.svg)
-
-Base starter architecture dan fondasi modular untuk pengembangan REST API terstruktur, terisolasi, dan siap pakai.
-
-- **Kategori:** Backend Starter Template & REST API Foundation
-- **Source Code:** [shorturl.at/Yo20G](https://shorturl.at/Yo20G)
-
----
+<br/>
 
 ![Hubungi Saya](./assets/section-connect.svg)
 
-[![Instagram](./assets/instagram.svg)](https://instagram.com/kyzzapis)
-[![TikTok](./assets/tiktok.svg)](https://tiktok.com/@mommyykyuu)
-[![WhatsApp](./assets/whatsapp.svg)](https://wa.me/kyuryn)
-[![YouTube](./assets/youtube.svg)](https://youtube.com/@momnykyuu)
+<p align="center">
+  <a href="https://instagram.com/kyzzapis"><img src="./assets/instagram.svg" alt="Instagram" /></a>
+  <a href="https://tiktok.com/@mommyykyuu"><img src="./assets/tiktok.svg" alt="TikTok" /></a>
+  <a href="https://wa.me/kyuryn"><img src="./assets/whatsapp.svg" alt="WhatsApp" /></a>
+  <a href="https://youtube.com/@momnykyuu"><img src="./assets/youtube.svg" alt="YouTube" /></a>
+</p>
 
-- **Instagram:** [@kyzzapis](https://instagram.com/kyzzapis)
-- **TikTok:** [@mommyykyuu](https://tiktok.com/@mommyykyuu)
-- **WhatsApp:** [wa.me/kyuryn](https://wa.me/kyuryn)
-- **YouTube:** [@momnykyuu](https://youtube.com/@momnykyuu)
+<br/>
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="To Be Continued" width="100%" />
+</p>

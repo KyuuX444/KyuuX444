@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 36" width="120" height="36">
-  <rect width="120" height="36" rx="6" fill="#0b111e" stroke="#1e293b" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 40" width="124" height="40">
+  <rect x="3" y="3" width="120" height="36" rx="3" fill="#ff3366"/>
+  <rect x="0" y="0" width="120" height="36" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="1.6"/>
   <!-- Kotlin Geometric Icon -->
   <g transform="translate(10, 9)">
     <polygon points="0,18 18,0 0,0" fill="#2563eb"/>

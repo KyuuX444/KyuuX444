@@ -1,92 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 140" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 148" width="100%" height="100%">
   <defs>
     <style>
-      @keyframes pulseLight {
-        0%, 100% { opacity: 1; transform: scale(1); }
-        50% { opacity: 0.35; transform: scale(0.85); }
+      @keyframes pulseGreen {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
       }
-      @keyframes radarSweep {
-        0% { transform: translateX(0); opacity: 0.2; }
-        50% { opacity: 0.8; }
-        100% { transform: translateX(850px); opacity: 0.2; }
-      }
-      .pulse-green {
-        transform-origin: 632px 36px;
-        animation: pulseLight 1.8s ease-in-out infinite;
-      }
-      .pulse-blue {
-        transform-origin: 36px 36px;
-        animation: pulseLight 2.4s ease-in-out infinite;
+      .pulse-dot {
+        animation: pulseGreen 1.8s ease-in-out infinite;
       }
     </style>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090d16"/>
-      <stop offset="100%" stop-color="#04060a"/>
-    </linearGradient>
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2563eb"/>
-      <stop offset="50%" stop-color="#60a5fa"/>
-      <stop offset="100%" stop-color="#2563eb"/>
-    </linearGradient>
-    <pattern id="cardGrid" width="16" height="16" patternUnits="userSpaceOnUse">
-      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#1e293b" stroke-width="0.5" stroke-opacity="0.25"/>
+    <pattern id="stripDots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e293b" fill-opacity="0.5"/>
     </pattern>
   </defs>
 
-  <!-- Container Box -->
-  <rect width="850" height="140" rx="10" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1"/>
-  <rect width="850" height="140" rx="10" fill="url(#cardGrid)"/>
-
-  <!-- Top Accent Bar -->
-  <rect x="0" y="0" width="850" height="3" rx="1.5" fill="url(#accentLine)"/>
-
-  <!-- Segment 1: Identity & Location -->
-  <g transform="translate(30, 26)">
-    <circle class="pulse-blue" cx="6" cy="10" r="3.5" fill="#3b82f6"/>
-    <text x="18" y="14" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#60a5fa" letter-spacing="1">
-      PROFIL &amp; DOMISILI
+  <!-- Panel 1: Koma 01 - Origin -->
+  <g transform="translate(4, 4)">
+    <rect x="4" y="4" width="266" height="134" rx="3" fill="#38bdf8"/>
+    <rect x="0" y="0" width="266" height="134" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="2"/>
+    <rect x="0" y="0" width="266" height="134" rx="3" fill="url(#stripDots)"/>
+    <rect x="0" y="0" width="266" height="28" fill="#161e2e" stroke="#f8fafc" stroke-width="0"/>
+    <line x1="0" y1="28" x2="266" y2="28" stroke="#f8fafc" stroke-width="1.5"/>
+    <text x="14" y="19" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#38bdf8" letter-spacing="1">
+      KOMA 01 // PROFIL
     </text>
-    <text x="0" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#f8fafc">
-      Usia: 17 Tahun // Indonesia
+    <text x="252" y="19" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#64748b">
+      出身
     </text>
-    <text x="0" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="400" fill="#94a3b8">
-      Jawa Tengah, Indonesia
+    <text x="16" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#ffffff">
+      17 Tahun • Indonesia
+    </text>
+    <text x="16" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8">
+      Jawa Tengah, ID
+    </text>
+    <rect x="16" y="104" width="112" height="20" rx="2" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+    <text x="72" y="118" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#bae6fd">
+      ALIAS: S.d.y
     </text>
   </g>
 
-  <!-- Divider 1 -->
-  <line x1="285" y1="26" x2="285" y2="114" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3"/>
-
-  <!-- Segment 2: Target & Goal -->
-  <g transform="translate(315, 26)">
-    <circle cx="6" cy="10" r="3" fill="#38bdf8"/>
-    <text x="18" y="14" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="1">
-      CITA-CITA &amp; FOKUS
+  <!-- Panel 2: Koma 02 - Ambition -->
+  <g transform="translate(290, 4)">
+    <rect x="4" y="4" width="266" height="134" rx="3" fill="#ff3366"/>
+    <rect x="0" y="0" width="266" height="134" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="2"/>
+    <rect x="0" y="0" width="266" height="134" rx="3" fill="url(#stripDots)"/>
+    <rect x="0" y="0" width="266" height="28" fill="#161e2e"/>
+    <line x1="0" y1="28" x2="266" y2="28" stroke="#f8fafc" stroke-width="1.5"/>
+    <text x="14" y="19" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#ff3366" letter-spacing="1">
+      KOMA 02 // TARGET
     </text>
-    <text x="0" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#f8fafc">
+    <text x="252" y="19" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#64748b">
+      目標
+    </text>
+    <text x="16" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#ffffff">
       Senior Developer
     </text>
-    <text x="0" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="400" fill="#94a3b8">
+    <text x="16" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8">
       Backend Engineering &amp; Dev Tools
+    </text>
+    <rect x="16" y="104" width="144" height="20" rx="2" fill="#0f172a" stroke="#ff3366" stroke-width="1"/>
+    <text x="88" y="118" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#fda4af">
+      HIGH-PERF SYSTEMS
     </text>
   </g>
 
-  <!-- Divider 2 -->
-  <line x1="590" y1="26" x2="590" y2="114" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3"/>
-
-  <!-- Segment 3: System Status -->
-  <g transform="translate(620, 26)">
-    <circle class="pulse-green" cx="6" cy="10" r="3.5" fill="#10b981"/>
-    <text x="18" y="14" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#93c5fd" letter-spacing="1">
-      STATUS SISTEM
+  <!-- Panel 3: Koma 03 - Status -->
+  <g transform="translate(576, 4)">
+    <rect x="4" y="4" width="266" height="134" rx="3" fill="#facc15"/>
+    <rect x="0" y="0" width="266" height="134" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="2"/>
+    <rect x="0" y="0" width="266" height="134" rx="3" fill="url(#stripDots)"/>
+    <rect x="0" y="0" width="266" height="28" fill="#161e2e"/>
+    <line x1="0" y1="28" x2="266" y2="28" stroke="#f8fafc" stroke-width="1.5"/>
+    <text x="14" y="19" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#facc15" letter-spacing="1">
+      KOMA 03 // STATUS
     </text>
-    <rect x="0" y="28" width="135" height="24" rx="4" fill="#0f172a" stroke="#2563eb" stroke-width="0.9"/>
-    <circle cx="12" cy="40" r="3" fill="#38bdf8"/>
-    <text x="22" y="44" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#93c5fd">
-      ONLINE // AKTIF
+    <text x="252" y="19" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#64748b">
+      状態
     </text>
-    <text x="0" y="74" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="500" fill="#64748b">
+    <g transform="translate(16, 48)">
+      <rect x="0" y="0" width="166" height="30" rx="3" fill="#052e16" stroke="#22c55e" stroke-width="1.5"/>
+      <circle class="pulse-dot" cx="16" cy="15" r="4.5" fill="#4ade80"/>
+      <text x="30" y="19" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="800" fill="#86efac">
+        ONLINE // AKTIF
+      </text>
+    </g>
+    <text x="16" y="106" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#94a3b8">
       MODE_BUILDER: ON
+    </text>
+    <text x="16" y="122" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="10.5" font-weight="500" fill="#64748b">
+      SIAP KOLABORASI &amp; EKSPERIMEN
     </text>
   </g>
 </svg>

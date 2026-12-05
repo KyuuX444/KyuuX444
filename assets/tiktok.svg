@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 36" width="130" height="36">
-  <rect width="130" height="36" rx="6" fill="#0b111e" stroke="#1e293b" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 40" width="134" height="40">
+  <rect x="3" y="3" width="130" height="36" rx="3" fill="#facc15"/>
+  <rect x="0" y="0" width="130" height="36" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="1.6"/>
   <!-- TikTok Note Vector -->
   <g transform="translate(10, 8)">
     <path d="M12 2v10.5a4.5 4.5 0 1 1-4.5-4.5c.5 0 1 .1 1.5.3V11a2.5 2.5 0 1 0 2.5 2.5V6a7 7 0 0 0 4.5 2V5.5A5 5 0 0 1 12 2z" fill="#38bdf8"/>
