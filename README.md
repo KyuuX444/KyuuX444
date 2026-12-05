@@ -51,8 +51,8 @@
 <img src="./assets/section-stats.svg" alt="Gulungan 03: Statistik GitHub" width="850" height="48" />
 
 <p align="center">
-  <img width="415" height="170" src="https://github-readme-stats.vercel.app/api?username=KyuuX444&show_icons=true&include_all_commits=true&bg_color=0a0d14&title_color=d4af37&text_color=f3ede2&icon_color=2dd4bf&border_color=d4af37&border_radius=4" alt="Statistik GitHub KyuuX444" />
-  <img width="340" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyuuX444&layout=compact&langs_count=8&bg_color=0a0d14&title_color=2dd4bf&text_color=f3ede2&border_color=2dd4bf&border_radius=4" alt="Bahasa Teratas KyuuX444" />
+  <img width="415" height="170" src="./assets/stats.svg" alt="Statistik GitHub KyuuX444" />
+  <img width="415" height="170" src="./assets/top-langs.svg" alt="Bahasa Teratas KyuuX444" />
 </p>
 
 <br/>
