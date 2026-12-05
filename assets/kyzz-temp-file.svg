@@ -1,25 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 124" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272 132" width="272" height="132">
   <defs>
     <pattern id="arcDots2" width="8" height="8" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="0.9" fill="#1e293b" fill-opacity="0.5"/>
     </pattern>
   </defs>
-  <rect x="6" y="6" width="410" height="114" rx="3" fill="#ff3366"/>
-  <rect x="2" y="2" width="410" height="114" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="2"/>
-  <rect x="2" y="2" width="410" height="114" rx="3" fill="url(#arcDots2)"/>
+  <rect x="5" y="5" width="262" height="122" rx="3" fill="#38bdf8"/>
+  <rect x="1" y="1" width="262" height="122" rx="3" fill="#0d111a" stroke="#f8fafc" stroke-width="2"/>
+  <rect x="1" y="1" width="262" height="122" rx="3" fill="url(#arcDots2)"/>
 
-  <!-- Top Arc Tag -->
-  <rect x="16" y="14" width="64" height="20" rx="2" fill="#ff3366"/>
-  <text x="48" y="28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="900" fill="#ffffff">ARC 02</text>
-  <rect x="330" y="14" width="68" height="20" rx="2" fill="#0f172a" stroke="#ff3366" stroke-width="1"/>
-  <text x="364" y="28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#fda4af">STORAGE</text>
+  <rect x="14" y="14" width="58" height="20" rx="2" fill="#38bdf8"/>
+  <text x="43" y="28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="900" fill="#0d111a">ARC 02</text>
+  <text x="248" y="28" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#94a3b8">STORAGE</text>
 
-  <!-- Icon Box -->
-  <rect x="16" y="46" width="54" height="54" rx="3" fill="#0f172a" stroke="#f8fafc" stroke-width="1.5"/>
-  <path d="M33 58 L46 58 L54 66 L54 88 L33 88 Z" fill="none" stroke="#ff3366" stroke-width="2.2" stroke-linejoin="round"/>
-  <path d="M46 58 L46 66 L54 66" fill="none" stroke="#f8fafc" stroke-width="2" stroke-linejoin="round"/>
-
-  <!-- Content -->
-  <text x="84" y="68" font-family="'Impact', 'Arial Black', -apple-system, sans-serif" font-size="19" font-weight="900" fill="#ffffff" letter-spacing="0.5">Kyzz Temp</text>
-  <text x="84" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#94a3b8">Temporary file hosting &amp; sharing instan.</text>
+  <text x="14" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#ffffff">Kyzz Temp</text>
+  <text x="14" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#94a3b8">Temporary file hosting &amp;</text>
+  <text x="14" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#94a3b8">distribusi berkas instan.</text>
 </svg>

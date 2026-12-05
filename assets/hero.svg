@@ -1,55 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="850" height="240">
   <defs>
-    <style>
-      @keyframes pulseDot {
-        0%, 100% { opacity: 1; transform: scale(1); }
-        50% { opacity: 0.35; transform: scale(0.8); }
-      }
-      @keyframes blinkCursor {
-        0%, 49% { opacity: 1; }
-        50%, 100% { opacity: 0; }
-      }
-      @keyframes floatSfx {
-        0%, 100% { transform: translateY(0px) rotate(-6deg); }
-        50% { transform: translateY(-4px) rotate(-4deg); }
-      }
-      @keyframes speedPulse {
-        0%, 100% { opacity: 0.28; }
-        50% { opacity: 0.6; }
-      }
-      .pulse-dot {
-        transform-origin: 48px 42px;
-        animation: pulseDot 1.8s ease-in-out infinite;
-      }
-      .cursor-blink {
-        animation: blinkCursor 0.9s infinite;
-      }
-      .sfx-float {
-        transform-origin: 730px 74px;
-        animation: floatSfx 3.2s ease-in-out infinite;
-      }
-      .speed-lines {
-        animation: speedPulse 3s ease-in-out infinite;
-      }
-    </style>
-
-    <!-- Halftone Screentone Pattern -->
     <pattern id="halftone" width="8" height="8" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.15" fill="#1e293b" fill-opacity="0.7"/>
       <circle cx="6" cy="6" r="0.8" fill="#1e293b" fill-opacity="0.45"/>
     </pattern>
-
-    <!-- Diagonal Manga Hatching -->
     <pattern id="mangaHatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
       <line x1="0" y1="0" x2="0" y2="10" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.14"/>
     </pattern>
-
     <linearGradient id="inkPanel" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b0e16"/>
       <stop offset="65%" stop-color="#101522"/>
       <stop offset="100%" stop-color="#080a10"/>
     </linearGradient>
-
     <clipPath id="panelClip">
       <rect x="6" y="6" width="832" height="222" rx="4"/>
     </clipPath>
@@ -66,8 +28,7 @@
     <rect x="6" y="6" width="832" height="222" fill="url(#halftone)" opacity="0.55"/>
     <polygon points="560,6 838,6 838,228 470,228" fill="url(#mangaHatch)"/>
 
-    <!-- Action Speedlines (Top-Right Burst) -->
-    <g class="speed-lines" stroke="#38bdf8" stroke-linecap="round">
+    <g stroke="#38bdf8" stroke-opacity="0.38" stroke-linecap="round">
       <line x1="840" y1="18" x2="640" y2="62" stroke-width="1.5"/>
       <line x1="840" y1="44" x2="610" y2="88" stroke-width="2.2"/>
       <line x1="840" y1="78" x2="655" y2="108" stroke-width="1.2"/>
@@ -76,33 +37,30 @@
       <line x1="840" y1="192" x2="620" y2="188" stroke-width="1.8"/>
     </g>
 
-    <!-- Diagonal Manga Gutter Accent -->
-    <polygon points="575,6 593,6 508,228 490,228" fill="#ff3366" opacity="0.9"/>
-    <polygon points="598,6 604,6 519,228 513,228" fill="#f8fafc" opacity="0.8"/>
+    <polygon points="575,6 593,6 508,228 490,228" fill="#ff3366" opacity="0.92"/>
+    <polygon points="598,6 604,6 519,228 513,228" fill="#f8fafc" opacity="0.82"/>
   </g>
 
   <!-- Top Volume / Chapter Strip -->
   <g transform="translate(34, 28)">
     <rect x="0" y="0" width="128" height="24" rx="2" fill="#ff3366" stroke="#f8fafc" stroke-width="1.5"/>
-    <text x="64" y="16" text-anchor="middle" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#ffffff" letter-spacing="1">
+    <text x="64" y="16" text-anchor="middle" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#ffffff">
       VOL.17 // CH.01
     </text>
 
-    <circle class="pulse-dot" cx="14" cy="14" r="0" fill="none"/>
     <g transform="translate(142, 0)">
-      <rect x="0" y="0" width="236" height="24" rx="2" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
-      <circle cx="14" cy="12" r="4" fill="#10b981"/>
-      <text x="26" y="16" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#bae6fd" letter-spacing="0.8">
-        STATUS: MEMBANGUN &amp; BERKARYA
+      <rect x="0" y="0" width="224" height="24" rx="2" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+      <text x="14" y="16" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#bae6fd">
+        Aktif Membangun &amp; Berkarya
       </text>
     </g>
   </g>
 
   <!-- Main Manga Title -->
-  <text x="36" y="114" font-family="'Impact', 'Arial Black', -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="900" fill="#000000" letter-spacing="1">
+  <text x="36" y="114" font-family="'Impact', 'Arial Black', -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="900" fill="#000000" letter-spacing="0.5">
     MOMMY KYUU
   </text>
-  <text x="33" y="111" font-family="'Impact', 'Arial Black', -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="1">
+  <text x="33" y="111" font-family="'Impact', 'Arial Black', -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="0.5">
     MOMMY KYUU
   </text>
 
@@ -110,18 +68,17 @@
   <g transform="translate(335, 74) rotate(-3)">
     <rect x="3" y="3" width="84" height="32" rx="3" fill="#ff3366"/>
     <rect x="0" y="0" width="84" height="32" rx="3" fill="#f8fafc" stroke="#0b0e16" stroke-width="2"/>
-    <text x="42" y="21" text-anchor="middle" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="14" font-weight="900" fill="#0b0e16" letter-spacing="1">
+    <text x="42" y="21" text-anchor="middle" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="14" font-weight="900" fill="#0b0e16">
       S.d.y
     </text>
   </g>
 
   <!-- Manga Speech Bubble for Role -->
   <g transform="translate(34, 130)">
-    <path d="M 0 6 Q 0 0 6 0 L 246 0 Q 252 0 252 6 L 252 28 Q 252 34 246 34 L 46 34 L 34 44 L 36 34 L 6 34 Q 0 34 0 28 Z" fill="#f8fafc" stroke="#0b0e16" stroke-width="2"/>
-    <text x="14" y="22" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="800" fill="#0b0e16" letter-spacing="1.2">
-      DEVELOPER / BUILDER
+    <path d="M 0 6 Q 0 0 6 0 L 230 0 Q 236 0 236 6 L 236 28 Q 236 34 230 34 L 46 34 L 34 44 L 36 34 L 6 34 Q 0 34 0 28 Z" fill="#f8fafc" stroke="#0b0e16" stroke-width="2"/>
+    <text x="16" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#0b0e16">
+      Developer / Builder
     </text>
-    <rect class="cursor-blink" x="228" y="9" width="8" height="16" fill="#ff3366"/>
   </g>
 
   <!-- Bio Line -->
@@ -129,17 +86,15 @@
     Merancang REST API cepat, bot otomatisasi, developer tools &amp; sistem eksperimental.
   </text>
 
-  <!-- Right Panel: Manga Katakana SFX & Emblem -->
-  <g class="sfx-float">
-    <text x="725" y="88" text-anchor="middle" font-family="'Hiragino Kaku Gothic Pro', 'Meiryo', sans-serif" font-size="38" font-weight="900" fill="#38bdf8" stroke="#0b0e16" stroke-width="2" letter-spacing="2">
-      ドン!!
-    </text>
-  </g>
+  <!-- Right Panel: Manga Katakana SFX & Target Card -->
+  <text x="725" y="88" text-anchor="middle" transform="rotate(-5 725 88)" font-family="'Hiragino Kaku Gothic Pro', 'Meiryo', sans-serif" font-size="38" font-weight="900" fill="#38bdf8" stroke="#0b0e16" stroke-width="2">
+    ドン!!
+  </text>
 
   <g transform="translate(650, 120)">
     <rect x="4" y="4" width="152" height="72" rx="4" fill="#ff3366"/>
     <rect x="0" y="0" width="152" height="72" rx="4" fill="#0f172a" stroke="#f8fafc" stroke-width="2"/>
-    <text x="76" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#38bdf8" letter-spacing="1.5">
+    <text x="76" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="800" fill="#38bdf8">
       NEXT ARC
     </text>
     <line x1="18" y1="35" x2="134" y2="35" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 3"/>

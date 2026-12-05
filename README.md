@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Mommy Kyuu — Manga Cover" width="100%" />
+  <img src="./assets/hero.svg" alt="Mommy Kyuu: Manga Cover" width="850" height="240" />
 </p>
 
 <p align="center">
-  <img src="./assets/overview-card.svg" alt="3-Panel Overview Strip" width="100%" />
+  <img src="./assets/overview-card.svg" alt="Strip 3-Panel Profil" width="850" height="148" />
 </p>
 
 <br/>
 
-![Tentang Saya](./assets/section-about.svg)
+<img src="./assets/section-about.svg" alt="Chapter 01: Tentang Saya" width="850" height="48" />
 
 > *"Mengubah ide menjadi perangkat lunak fungsional melalui rekayasa pragmatis dan eksperimen berkelanjutan."*
 
@@ -23,74 +23,66 @@
 
 <br/>
 
-![Arsenal & Stack](./assets/section-tech.svg)
+<img src="./assets/section-tech.svg" alt="Chapter 02: Arsenal & Stack" width="850" height="48" />
 
 <p align="center">
-  <img src="./assets/go.svg" alt="Go" />
-  <img src="./assets/kotlin.svg" alt="Kotlin" />
-  <img src="./assets/java.svg" alt="Java" />
-  <img src="./assets/nodejs.svg" alt="Node.js" />
-  <img src="./assets/php.svg" alt="PHP" />
-  <img src="./assets/dart.svg" alt="Dart" />
+  <img src="./assets/go.svg" alt="Go" width="124" height="40" />
+  <img src="./assets/kotlin.svg" alt="Kotlin" width="124" height="40" />
+  <img src="./assets/java.svg" alt="Java" width="114" height="40" />
+  <img src="./assets/nodejs.svg" alt="Node.js" width="124" height="40" />
+  <img src="./assets/php.svg" alt="PHP" width="114" height="40" />
+  <img src="./assets/dart.svg" alt="Dart" width="114" height="40" />
 </p>
 <p align="center">
-  <img src="./assets/typescript.svg" alt="TypeScript" />
-  <img src="./assets/javascript.svg" alt="JavaScript" />
-  <img src="./assets/css.svg" alt="CSS" />
-  <img src="./assets/sql.svg" alt="SQL" />
-  <img src="./assets/git.svg" alt="Git" />
-</p>
-
-<br/>
-
-![Power Level](./assets/section-stats.svg)
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KyuuX444&show_icons=true&include_all_commits=true&bg_color=0d111a&title_color=38bdf8&text_color=cbd5e1&icon_color=ff3366&border_color=f8fafc&border_radius=4" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyuuX444&layout=compact&langs_count=8&bg_color=0d111a&title_color=facc15&text_color=cbd5e1&border_color=f8fafc&border_radius=4" alt="Top Languages" />
+  <img src="./assets/typescript.svg" alt="TypeScript" width="134" height="40" />
+  <img src="./assets/javascript.svg" alt="JavaScript" width="134" height="40" />
+  <img src="./assets/css.svg" alt="CSS" width="114" height="40" />
+  <img src="./assets/sql.svg" alt="SQL" width="114" height="40" />
+  <img src="./assets/git.svg" alt="Git" width="114" height="40" />
 </p>
 
 <br/>
 
-![Story Arcs](./assets/section-projects.svg)
+<img src="./assets/section-stats.svg" alt="Chapter 03: Statistik GitHub" width="850" height="48" />
+
+<p align="center">
+  <img width="415" height="170" src="https://github-readme-stats.vercel.app/api?username=KyuuX444&show_icons=true&include_all_commits=true&bg_color=0d111a&title_color=38bdf8&text_color=cbd5e1&icon_color=ff3366&border_color=f8fafc&border_radius=4" alt="Statistik GitHub KyuuX444" />
+  <img width="340" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KyuuX444&layout=compact&langs_count=8&bg_color=0d111a&title_color=ff3366&text_color=cbd5e1&border_color=f8fafc&border_radius=4" alt="Bahasa Teratas KyuuX444" />
+</p>
+
+<br/>
+
+<img src="./assets/section-projects.svg" alt="Chapter 04: Story Arcs" width="850" height="48" />
+
+<p align="center">
+  <a href="https://api.kyzzz.xyz">
+    <img src="./assets/kyzz-apis.svg" alt="Kyzz Apis: Flagship API Suite" width="850" height="120" />
+  </a>
+</p>
+<p align="center">
+  <sub><b>Live Deployment:</b> <a href="https://api.kyzzz.xyz">api.kyzzz.xyz</a></sub>
+</p>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://api.kyzzz.xyz">
-        <img src="./assets/kyzz-apis.svg" alt="Kyzz Apis" width="100%" />
-      </a>
-      <br/>
-      <sub>Platform API &amp; developer tools untuk integrasi backend dan endpoint siap pakai.</sub>
-      <br/>
-      <sub><b>Live:</b> <a href="https://api.kyzzz.xyz">api.kyzzz.xyz</a></sub>
-    </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://tempfiles-ecru.vercel.app/">
-        <img src="./assets/kyzz-temp-file.svg" alt="Kyzz Temp" width="100%" />
+        <img src="./assets/kyzz-temp-file.svg" alt="Kyzz Temp" width="272" height="132" />
       </a>
       <br/>
-      <sub>Temporary file hosting &amp; file sharing cepat untuk distribusi berkas sementara.</sub>
-      <br/>
-      <sub><b>Demo:</b> <a href="https://tempfiles-ecru.vercel.app/">tempfiles-ecru.vercel.app</a> • <b>Src:</b> <a href="https://sfile.co/aFV577xkdHi">sfile.co</a></sub>
+      <sub><b>Demo:</b> <a href="https://tempfiles-ecru.vercel.app/">Vercel</a> • <b>Src:</b> <a href="https://sfile.co/aFV577xkdHi">sfile.co</a></sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/KyuuX444/kyzz-temp">
-        <img src="./assets/kyzz-temp-mail.svg" alt="Kyzz Temp Mail" width="100%" />
+        <img src="./assets/kyzz-temp-mail.svg" alt="Kyzz Temp Mail" width="272" height="132" />
       </a>
       <br/>
-      <sub>Disposable temporary email modern untuk menerima verifikasi &amp; kotak masuk instan.</sub>
-      <br/>
-      <sub><b>Demo:</b> <a href="https://tempfiles-ecru.vercel.app/">tempfiles-ecru.vercel.app</a> • <b>Src:</b> <a href="https://github.com/KyuuX444/kyzz-temp">GitHub</a></sub>
+      <sub><b>Demo:</b> <a href="https://tempfiles-ecru.vercel.app/">Vercel</a> • <b>Src:</b> <a href="https://github.com/KyuuX444/kyzz-temp">GitHub</a></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://shorturl.at/Yo20G">
-        <img src="./assets/base-rest-api.svg" alt="Base REST API" width="100%" />
+        <img src="./assets/base-rest-api.svg" alt="Base REST API" width="272" height="132" />
       </a>
-      <br/>
-      <sub>Base starter architecture &amp; fondasi modular untuk pengembangan REST API terstruktur.</sub>
       <br/>
       <sub><b>Src:</b> <a href="https://shorturl.at/Yo20G">shorturl.at/Yo20G</a></sub>
     </td>
@@ -99,17 +91,17 @@
 
 <br/>
 
-![Hubungi Saya](./assets/section-connect.svg)
+<img src="./assets/section-connect.svg" alt="Chapter 05: Hubungi Saya" width="850" height="48" />
 
 <p align="center">
-  <a href="https://instagram.com/kyzzapis"><img src="./assets/instagram.svg" alt="Instagram" /></a>
-  <a href="https://tiktok.com/@mommyykyuu"><img src="./assets/tiktok.svg" alt="TikTok" /></a>
-  <a href="https://wa.me/kyuryn"><img src="./assets/whatsapp.svg" alt="WhatsApp" /></a>
-  <a href="https://youtube.com/@momnykyuu"><img src="./assets/youtube.svg" alt="YouTube" /></a>
+  <a href="https://instagram.com/kyzzapis"><img src="./assets/instagram.svg" alt="Instagram" width="144" height="40" /></a>
+  <a href="https://tiktok.com/@mommyykyuu"><img src="./assets/tiktok.svg" alt="TikTok" width="134" height="40" /></a>
+  <a href="https://wa.me/kyuryn"><img src="./assets/whatsapp.svg" alt="WhatsApp" width="144" height="40" /></a>
+  <a href="https://youtube.com/@momnykyuu"><img src="./assets/youtube.svg" alt="YouTube" width="139" height="40" /></a>
 </p>
 
 <br/>
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="To Be Continued" width="100%" />
+  <img src="./assets/footer.svg" alt="To Be Continued" width="850" height="64" />
 </p>
